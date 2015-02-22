@@ -7,7 +7,7 @@ Trouxemos o conceito de hackathon colaborativo para o Brasil, nossa premissa é 
 ### Número de participantes  
 Não haverá mínimo de participantes por grupo, você poderá desenvolver seu projeto sozinho da maneira que quiser, porém, existirá um máximo de 5 participantes por grupo.
 ### 36 horas de desenvolvimento
-O evento ocorrerá nos dias 10, 11, 12 de julho de 2015. Tendo início na sexta-feira(10/07) às 18h e terminando `ss 18h de domingo (12/07).  
+O evento ocorrerá nos dias 10, 11, 12 de julho de 2015. Tendo início na sexta-feira(10/07) às 18h e terminando às 18h de domingo (12/07).  
 ### Tecnologias utilizadas  
 Não haverá nenhum tipo de restrição sobre o software, linguagem de programação ou hardware desenvolvido.  
 ### Fase de apresentações
